@@ -1,0 +1,87 @@
+.kutu{
+  background-color: hsl(0, 0%, 100%);
+  max-width: 700px;
+  padding: 40px;
+  margin: 50px auto;
+  box-sizing: border-box;
+  border-radius: 20px 20px 120px 20px;
+  box-shadow: 0 15px 30px hsla(0, 0%, 0%, 0.08);
+}
+
+.takvim{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.takvim > div{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.takvim label{
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: hsl(0, 1%, 44%);
+}
+
+.takvim input{
+  width: 120px;
+  padding: 12px 14px;
+  font-size: 20px;
+  font-weight: 700;
+  border: 1px solid hsl(0, 0%, 86%);
+  border-radius: 8px;
+}
+
+.ayirici {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+} 
+
+.ayirici::before {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: hsl(0, 0%, 86%);
+}
+
+button[type="submit"] {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  margin-left: auto;
+  width: 64px;
+  height: 64px;
+  border: none;
+  border-radius: 50%;
+  background-color: hsl(259, 100%, 65%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: hsl(0, 0%, 8%);
+}
+
+.sonuc {
+  margin-top: 24px;
+  font-size: 56px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.sonuc p {
+  margin: 0;
+}
+
+.sonuc span {
+  color: hsl(259, 100%, 65%);
+}
