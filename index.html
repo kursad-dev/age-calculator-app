@@ -2,46 +2,41 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="stylesheet" href="stil.css">
-  
   <title>Frontend Mentor | Age calculator app</title>
-
-  
 </head>
 <body>
-
-  <div class="kutu">
-      <form action="">
-        <div class="takvim">
-          <div class="alan">
-            <label for="gun">DAY</label>
-            <input type="number" id="gun" placeholder="DD">
-          </div>
-          <div class="alan">
-            <label for="ay">MONTH</label>
-            <input type="number" id="ay" placeholder="MM">
-          </div>
-          <div class="alan">
-            <label for="yil">YEAR</label>
-            <input type="number" id="yil" placeholder="YYYY">
-          </div>
+  <main class="kutu">
+    <h1 class="sr-only">Age calculator app</h1>
+    <form action="">
+      <div class="takvim">
+        <div class="alan">
+          <label for="gun">DAY</label>
+          <input type="number" id="gun" placeholder="DD">
         </div>
+        <div class="alan">
+          <label for="ay">MONTH</label>
+          <input type="number" id="ay" placeholder="MM">
+        </div>
+        <div class="alan">
+          <label for="yil">YEAR</label>
+          <input type="number" id="yil" placeholder="YYYY">
+        </div>
+      </div>
+      <div class="ayirici">
         <button type="submit" aria-label="Hesapla">
-          <img src="./assets/images/icon-arrow.svg" alt="">
+          <img src="icon-arrow.svg" alt="">
         </button>
+      </div>
     </form>
-    
     <div class="sonuc">
-      <p><span id="sonuc-yil">--</span> years</p>
-      <p><span id="sonuc-ay">--</span> months</p>
-      <p><span id="sonuc-gun">--</span> days</p>
+      <p><span>--</span> years</p>
+      <p><span>--</span> months</p>
+      <p><span>--</span> days</p>
     </div>
-  </div>
-
-  
+  </main>
   <script src="app.js"></script>
 </body>
 </html>
